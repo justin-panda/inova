@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>INOVA - Information Technology and Organization of Real Applications</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#1a2b4d',secondary:'#ff6b2b'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                   <img class="logoi" src="logo.png" alt="">
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-primary font-medium">Accueil</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-primary font-medium">Services</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-primary font-medium">A propos</a>
+                    <a href="#contact" class="bg-secondary text-white px-4 py-2 rounded-button font-medium hover:bg-opacity-90 transition duration-300 cursor-pointer">Contactez-nous</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-menu-line ri-lg"></i>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Accueil</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Services</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">A propos</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-primary font-medium">Contactez-nous</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-24 pb-16 md:pt-32 md:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center text-center">
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight max-w-3xl">
+                    La technologie du béton au service de vos ambitions
+                </h1>
+                <div class="w-24 h-1 bg-secondary my-6"></div>
+                <p class="text-gray-300 text-lg md:text-xl max-w-2xl mb-8">
+                    Nous concevons des solutions informatiques innovantes, 
+                    efficaces et sur mesure pour répondre aux besoins réels des entreprises et transformer votre paysage numérique.
+                </p>
+                <a href="#contact" class="bg-secondary text-white px-6 py-3 rounded-button font-medium text-lg hover:bg-opacity-90 transition duration-300 shadow-lg cursor-pointer">
+                   Commencer
+                </a>
+            </div>
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                <div class="bg-white bg-opacity-10 rounded-lg p-4 md:p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center text-secondary mb-3">
+                        <i class="ri-code-s-slash-line ri-2x"></i>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-1">Développement Web </h3>
+                    <p class="text-gray-300 text-sm">Sites Web et applications web réactifs et modernes.</p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-4 md:p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center text-secondary mb-3">
+                        <i class="ri-smartphone-line ri-2x"></i>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-1">Applications mobiles</h3>
+                    <p class="text-gray-300 text-sm">Applications mobiles natives et multiplateformes.</p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-4 md:p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center text-secondary mb-3">
+                        <i class="ri-server-line ri-2x"></i>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-1">Système informatique</h3>
+                    <p class="text-gray-300 text-sm">Nous concevons et développons des systèmes informatiques fiable.</p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-4 md:p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center text-secondary mb-3">
+                        <i class="ri-robot-line ri-2x"></i>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-1">Impression et studio</h3>
+                    <p class="text-gray-300 text-sm">Automatisation et optimisation des processus métier.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Nos services</h2>
+                <div class="w-16 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Nous proposons des solutions numériques complètes pour aider les entreprises à innover,
+                    optimiser et se développer dans le paysage technologique moderne.
+                </p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center mb-10">
+                <div class="flex space-x-2 bg-gray-200 p-1 rounded-full">
+                    <button class="tab-button px-4 py-2 rounded-full text-sm font-medium active-tab bg-white shadow-md text-primary" data-tab="development">Dévelopment</button>
+                    <button class="tab-button px-4 py-2 rounded-full text-sm font-medium text-gray-600" data-tab="infrastructure">Système informatique</button>
+                    <button class="tab-button px-4 py-2 rounded-full text-sm font-medium text-gray-600" data-tab="automation">Impression</button>
+                    <button class="tab-button px-4 py-2 rounded-full text-sm font-medium text-gray-600" data-tab="consulting">Studio photo & Vidéo</button>
+                </div>
+            </div>
+            
+            <div class="tab-content active" id="development-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-global-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">Développement d'applications Web</h3>
+                        <p class="text-gray-600 mb-4">
+                            Applications Web personnalisées conçues pour résoudre des défis commerciaux spécifiques, des portails clients aux systèmes
+                            d'entreprise complexes.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Conception réactive pour tous les appareils</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Frameworks modernes (React, Angular, Vue)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Integration et développement d'API</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-smartphone-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3"> Développement d'applications mobilses</h3>
+                        <p class="text-gray-600 mb-4">
+                            Applications mobiles natives et multiplateformes qui offrent des 
+                            Experiences utilisateur transparentes sur les appareils IOS et Android.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Développement natif I0S et Android</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Solutions multiplateformes (React Native, Flutter)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Fonctionalité et synchcronisation hors ligne</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="infrastructure-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-server-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">Infrastructure cloud</h3>
+                        <p class="text-gray-600 mb-4">
+                           Des solutions cloud évolutives, sécurisées et rentables adaptées aux besoins de votre entreprise.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Expertise AWS, Azure et Google cloud</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Infrastructure en tant que code (IaC)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Mise en oeuvres d'une architecture szans serveur </span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-database-2-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">Solutions de base données</h3>
+                        <p class="text-gray-600 mb-4">
+                            architectures de bases de données optmisées pour les Performance,
+                            l'évolutivité et l'intégrité des données.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Conception de base de données SQL et NoSQL</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Migration et intégration des données </span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Optimisation et suivi des Performances</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="automation-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-robot-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">Automatisation de processus</h3>
+                        <p class="text-gray-600 mb-4">
+                            Rationalisez les flux de travail et éliminez les taches manuelles grace à des solutions d'automatisation 
+                            intelligentes.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Automasitoon et optimisation des flux de tracail</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Automatisation dub traitement des documents</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Scripts et outils d'automatisation personnalisés</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-ai-generate ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">AI et apprentisage automatique</h3>
+                        <p class="text-gray-600 mb-4">
+                            Exploitez la puissance de l'IA pour obtenir des informatios, faire des prédictions 
+                            et automatiser des décisions complexes.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Mise en oeuvre de l'analyse prédictive</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Solutions de treitement dub langage naturel</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Application de vision par ordinateur</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="consulting-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-lightbulb-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">Transformation numérique</h3>
+                        <p class="text-gray-600 mb-4">
+                            Des conseils stratégiques pour aider votre organisation à adopter les technologies  numériques et à faire 
+                            évoluer votre modèle d'affaires.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Développement de dtratégie numérique </span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Planification de la feulle de route technologique</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Accompagnement à la gestion du changement</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="service-card bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mb-4">
+                            <i class="ri-shield-check-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-3">conseil en sécurité informatique</h3>
+                        <p class="text-gray-600 mb-4">
+                           Protegez vos actifs numériques grace à des évolutions de sécurité complètes et à ds strategies de mis en oeuvre.
+                        </p>
+                        <ul class="text-gray-600 space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Audits et évaluations de sécuruté</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>conseil de conformité (RGPD, HIPAA, etc.)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-secondary mr-2 mt-1"></i>
+                                <span>Conception de l'architecture de sécurité</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Apprendre encore plus
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">A propos d'INOVA</h2>
+                <div class="w-16 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-300 max-w-2xl mx-auto">
+                  Nous sommes une société d'ingénierie numérique dediée à la conception de solutions informatiques 
+                  innovantes, efficaces et sur mesure pour répondre aux besoins réels des entreprises.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4">Notre mission</h3>
+                    <p class="text-gray-300 mb-6">
+                       Fournir ax organisations des solutions technologiques qui stimulent la croissance, l'efficacité et l'avantge concurentiel dans un monde 
+                       plus en plus numérique.
+                    </p>
+                    <h3 class="text-2xl font-semibold mb-4">Notre vision</h3>
+                    <p class="text-gray-300 mb-6">
+                         Etre la principal fournisseur de solutions numériques inovantes qui transforment les entrprises et créent une valeur durable pour nos clinets,
+                         nos employés et  nos communautés.
+                    </p>
+                    <div class="flex items-center space-x-4 mt-8">
+                        <a href="#contact" class="bg-secondary text-white px-5 py-2 rounded-button font-medium hover:bg-opacity-90 transition duration-300 shadow-md cursor-pointer">
+                            Entrer en contact
+                        </a>
+                        <a href="#services" class="border border-white text-white px-5 py-2 rounded-button font-medium hover:bg-white hover:text-primary transition duration-300 cursor-pointer">
+                           Nos service
+                        </a>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                        <div class="text-4xl font-bold text-secondary mb-2">250+</div>
+                        <p class="text-gray-300">Projets terminés</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                        <div class="text-4xl font-bold text-secondary mb-2">50+</div>
+                        <p class="text-gray-300">Membres de l'équipe</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                        <div class="text-4xl font-bold text-secondary mb-2">15+</div>
+                        <p class="text-gray-300">Années d'experiance</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                        <div class="text-4xl font-bold text-secondary mb-2">98%</div>
+                        <p class="text-gray-300">Satisfaction des clients</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h3 class="text-2xl font-semibold text-center mb-8"> Nos valeur fondamentales</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary bg-opacity-20 rounded-full text-secondary mb-4">
+                        <i class="ri-award-line ri-lg"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Excellences</h4>
+                    <p class="text-gray-300">
+                       Nous visons l'excellences dans tout ce que nous faisons, de la qualité du code à la communication avec clients.
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary bg-opacity-20 rounded-full text-secondary mb-4">
+                        <i class="ri-lightbulb-line ri-lg"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Innovation</h4>
+                    <p class="text-gray-300">
+                        Nous adoptons de nouvelles technologies et approches pour résoudre des problèmes complexes de manière créative.
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary bg-opacity-20 rounded-full text-secondary mb-4">
+                        <i class="ri-team-line ri-lg"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Collaboration</h4>
+                    <p class="text-gray-300">
+                      Nous travaillons en étroite Collaboration avec nos clients, format des partanariats fondés sur la confiance et le respect naturel.
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary bg-opacity-20 rounded-full text-secondary mb-4">
+                        <i class="ri-shield-check-line ri-lg"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Intégrité</h4>
+                    <p class="text-gray-300">
+                       Nous opérations avec honneteté, transparence et principes éthiques dans toutes nos interactions.
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary bg-opacity-20 rounded-full text-secondary mb-4">
+                        <i class="ri-user-heart-line ri-lg"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">orientation client</h4>
+                    <p class="text-gray-300">
+                        Nous accordons la priorité à la compréhension des besoins de nos clients et à la fourniture de solutions qui dépassent les attentes.
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary bg-opacity-20 rounded-full text-secondary mb-4">
+                        <i class="ri-rocket-line ri-lg"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2">Adaptabilité</h4>
+                    <p class="text-gray-300">
+                       Nous acceptons le changement et évoluons continuellement pour rester en tete dans un paysage technologique en évolutions rapide.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Etudes de cas</h2>
+                <div class="w-16 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                   Découvrons comment nous avons aidé des entreprises de divers secteurs à transformer leur présence et leurs opérations numériques.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="app mobile 2.jpg" alt="FinTech App" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded">FinTech</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-medium px-2.5 py-0.5 rounded ml-2">Application mobile</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Refonte de l'application bancaire mondiale</h3>
+                        <p class="text-gray-600 mb-4">
+                           Refonte d'une application bancaire mobile pour une institution financière mondiale, entrainant une augmentation de 35% de l'engagement des utitlisateurs.
+                        </p>
+                        <a href="#" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                           Voir l'étude de cas
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="e-commerce.jpg" alt="E-commerce Platform" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded">E-commerce</span>
+                            <span class="bg-yellow-100 text-yellow-800 text-xs font-medium px-2.5 py-0.5 rounded ml-2">platforme Web</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">platforme de commerce électronique de détail </h3>
+                        <p class="text-gray-600 mb-4">
+                            J'ai déleloppé une platforme de commerce électronique évolutive pour une chaine de vente au détail, leur permettant 
+                            d'étendre leur présence e ligne et d'augmenter leurs ventes de 120% .
+                        </p>
+                        <a href="#" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Voir l'étude de cas
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-200 relative">
+                        <img src="gestion 2.jpg" alt="Healthcare System" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-red-100 text-red-800 text-xs font-medium px-2.5 py-0.5 rounded">Soins de santé</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-medium px-2.5 py-0.5 rounded ml-2">Système de données</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Système de gestion des soins de santé</h3>
+                        <p class="text-gray-600 mb-4">
+                           Création d'un système intégré de gestion des soins de santé qui a amélioré l'accès aux données des patients et resuit le temps admiistractif de 45%.
+                        </p>
+                        <a href="#" class="text-secondary font-medium flex items-center hover:underline cursor-pointer">
+                            Voir l'étude de cas
+                            <i class="ri-arrow-right-line ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-primary text-primary font-medium rounded-button hover:bg-primary hover:text-white transition duration-300 cursor-pointer">
+                    Voir toutes les études de cas
+                    <i class="ri-arrow-right-line ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Entrer en contact</h2>
+                <div class="w-16 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Vous avez un projet en tete ou souhaitez en savoir plus sur nos services? Contactez-nous et discutons-en.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="form-group relative">
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent bg-white" placeholder=" " required>
+                            <label for="name" class="absolute left-4 top-3 text-gray-500 transition-transform origin-left">Nom et prénom </label>
+                        </div>
+                        
+                        <div class="form-group relative">
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent bg-white" placeholder=" " required>
+                            <label for="email" class="absolute left-4 top-3 text-gray-500 transition-transform origin-left">Adresse email</label>
+                        </div>
+                        
+                        <div class="form-group relative">
+                            <input type="text" id="company" name="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent bg-white" placeholder=" ">
+                            <label for="company" class="absolute left-4 top-3 text-gray-500 transition-transform origin-left">Nom de l'entreprise</label>
+                        </div>
+                        
+                        <div class="form-group relative">
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent bg-white" placeholder=" " required></textarea>
+                            <label for="message" class="absolute left-4 top-3 text-gray-500 transition-transform origin-left">Votre message</label>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-secondary text-white px-6 py-3 rounded-button font-medium hover:bg-opacity-90 transition duration-300 shadow-md cursor-pointer">
+                            Envoyer un message
+                        </button>
+                    </form>
+                    
+                    <div id="success-message" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-lg">
+                        Thank you for your message! We'll get back to you shortly.
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-gray-50 rounded-lg p-8 h-full">
+                        <h3 class="text-2xl font-semibold text-primary mb-6">Coordonnées</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mr-4">
+                                    <i class="ri-map-pin-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-1">Emplacement du bureau</h4>
+                                    <p class="text-gray-600">1234 Kindu du marché, Suite 500<br>Kinshasa, CA 94107</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mr-4">
+                                    <i class="ri-phone-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-1">Numéro de téléphone</h4>
+                                    <p class="text-gray-600">+243 822-010-639</p>
+                                    <p class="text-gray-600">+243 997-828-615</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mr-4">
+                                    <i class="ri-mail-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-1">Adresse email</h4>
+                                    <p class="text-gray-600">info@inova-tech.com</p>
+                                    <p class="text-gray-600">support@inova-tech.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 flex items-center justify-center bg-primary bg-opacity-10 rounded-full text-secondary mr-4">
+                                    <i class="ri-time-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-1">Horaires de travail</h4>
+                                    <p class="text-gray-600">Lundi - Vendredi: 9h00 - 18h00</p>
+                                    <p class="text-gray-600">Samedi - Dimanche: Fermé</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-medium text-gray-900 mb-3">Suivez-nous</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="social-icon w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                                    <i class="ri-whatsapp-fill ri-lg"></i>
+                                </a>
+                                <a href="#" class="social-icon w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                                    <i class="ri-tiktok-fill ri-lg"></i>
+                                </a>
+                                <a href="#" class="social-icon w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                                    <i class="ri-facebook-fill ri-lg"></i>
+                                </a>
+                                <a href="#" class="social-icon w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                                    <i class="ri-instagram-fill ri-lg"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="h-96 relative overflow-hidden">
+        <div class="absolute inset-0 bg-center bg-cover" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png');"></div>
+        <div class="absolute inset-0 bg-primary bg-opacity-20"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white p-6 rounded-lg shadow-lg max-w-sm w-full text-center">
+            <h3 class="text-xl font-semibold text-primary mb-2">Visitez notre bureau</h3>
+            <p class="text-gray-600 mb-4">1234 Kindu du marché, Suite 500<br>Kinshasa, CA 94107</p>
+            <a href="https://maps.google.com" target="_blank" class="inline-flex items-center justify-center px-4 py-2 bg-secondary text-white rounded-button hover:bg-opacity-90 transition duration-300 cursor-pointer">
+                Optenir l'itininéraire
+                <i class="ri-arrow-right-line ml-2"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="text-3xl font-['Pacifico'] text-white mb-4"><img class="logoi" src="logoi.png" alt=""></div>
+                    <p class="text-gray-300 mb-6">
+                       Technologies de l'information et organisations réels. Nous concevons des solutions informatiques innovantes, Performantes et sur mesure.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon w-8 h-8 flex items-center justify-center bg-white bg-opacity-20 text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                            <i class="ri-whatsapp-fill"></i>
+                        </a>
+                        <a href="#" class="social-icon w-8 h-8 flex items-center justify-center bg-white bg-opacity-20 text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                            <i class="ri-tiktok-fill"></i>
+                        </a>
+                        <a href="#" class="social-icon w-8 h-8 flex items-center justify-center bg-white bg-opacity-20 text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="social-icon w-8 h-8 flex items-center justify-center bg-white bg-opacity-20 text-white rounded-full hover:bg-secondary transition duration-300 cursor-pointer">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Accueil</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Services</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">A propos</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Etudes de cas</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Développement Web</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Développement d'applications mobiles</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Création de système informatique</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Impression numérique</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300 cursor-pointer">Studio photo et vidéo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Bulletin</h4>
+                    <p class="text-gray-300 mb-4">
+                        Abonnez-vous à notre newsletter pour recevoir des mise à jou sur nos services et informatiques technologiques.
+                    </p>
+                    <form class="space-y-2">
+                        <div class="relative">
+                            <input type="email" placeholder="Votre Adresse email" class="w-full px-4 py-2 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-secondary border-none">
+                        </div>
+                        <button type="submit" class="w-full bg-secondary text-white px-4 py-2 rounded-button font-medium hover:bg-opacity-90 transition duration-300 cursor-pointer">
+                           S'abonner
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                        © 2025 justin panda coding. Tous droits réservés. | vendredi, 27 juin 2025
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 text-sm hover:text-white transition duration-300 cursor-pointer">Politique de confidentialité</a>
+                        <a href="#" class="text-gray-400 text-sm hover:text-white transition duration-300 cursor-pointer">Condution d'utilisation</a>
+                        <a href="#" class="text-gray-400 text-sm hover:text-white transition duration-300 cursor-pointer">Politique relative aux cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobile-menu-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"></div>
+
+    <script id="navigation-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenuOverlay.classList.toggle('hidden');
+            });
+            
+            mobileMenuOverlay.addEventListener('click', function() {
+                mobileMenu.classList.add('hidden');
+                mobileMenuOverlay.classList.add('hidden');
+            });
+            
+            // Close mobile menu when clicking on a link
+            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuOverlay.classList.add('hidden');
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="tabs-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('active-tab', 'bg-white', 'shadow-md', 'text-primary');
+                        btn.classList.add('text-gray-600');
+                    });
+                    
+                    tabContents.forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Add active class to clicked button and corresponding content
+                    this.classList.add('active-tab', 'bg-white', 'shadow-md', 'text-primary');
+                    this.classList.remove('text-gray-600');
+                    
+                    document.getElementById(`${tabId}-content`).classList.add('active');
+                });
+            });
+        });
+    </script>
+
+    <script id="form-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            const successMessage = document.getElementById('success-message');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simulate form submission
+                setTimeout(() => {
+                    contactForm.reset();
+                    successMessage.classList.remove('hidden');
+                    
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        successMessage.classList.add('hidden');
+                    }, 5000);
+                }, 1000);
+            });
+            
+            // Form input animation
+            const formGroups = document.querySelectorAll('.form-group');
+            
+            formGroups.forEach(group => {
+                const input = group.querySelector('input, textarea');
+                const label = group.querySelector('label');
+                
+                input.addEventListener('focus', () => {
+                    label.style.transform = 'translateY(-20px) scale(0.8)';
+                    label.style.color = '#ff6b2b';
+                });
+                
+                input.addEventListener('blur', () => {
+                    if (input.value === '') {
+                        label.style.transform = '';
+                        label.style.color = '';
+                    }
+                });
+                
+                // Check on page load if input has value
+                if (input.value !== '') {
+                    label.style.transform = 'translateY(-20px) scale(0.8)';
+                }
+            });
+        });
+    </script>
+
+    <script id="animation-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate elements when they come into view
+            const animateOnScroll = function() {
+                const elements = document.querySelectorAll('.service-card');
+                
+                elements.forEach(element => {
+                    const elementPosition = element.getBoundingClientRect().top;
+                    const screenPosition = window.innerHeight / 1.2;
+                    
+                    if (elementPosition < screenPosition) {
+                        element.style.opacity = '1';
+                        element.style.transform = 'translateY(0)';
+                    }
+                });
+            };
+            
+            // Set initial state for animation
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            
+            // Run on scroll
+            window.addEventListener('scroll', animateOnScroll);
+            
+            // Run once on page load
+            animateOnScroll();
+        });
+    </script>
+</body>
+</html>
